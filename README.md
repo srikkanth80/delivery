@@ -1,2 +1,2 @@
 # delivery
-https://delivery.lenskart.com/
+from open AI, by Srikanth
